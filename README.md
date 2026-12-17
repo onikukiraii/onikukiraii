@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img alt="onikukiraii — きんとれとねるのがすき" src="assets/terminal-light.svg" width="880">
+  <img alt="onikukiraii — 筋トレと寝るのが好き" src="assets/terminal-light.svg" width="880">
 </picture>
 
 <picture>

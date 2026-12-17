@@ -108,7 +108,7 @@ async function build(t) {
 
   const walkers = (await Promise.all(WALKERS.map(walker))).join('');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="onikukiraii — きんとれとねるのがすき">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="onikukiraii — 筋トレと寝るのが好き">
 <defs>
   <clipPath id="win"><rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="9"/></clipPath>
   <clipPath id="ground"><rect x="0" y="${GROUND}" width="${W}" height="${H - GROUND}"/></clipPath>
@@ -153,7 +153,7 @@ ${faces}
   <text class="ui" x="${PAD}" y="124" font-size="12" letter-spacing="2.4" fill="${t.dim}">LEGAL TECH ENGINEER — TOKYO</text>
 
   ${prompt(t, 'cat about.txt', 166)}
-  <text class="jp" x="${PAD}" y="192" font-size="16" fill="${t.fg}">きんとれとねるのがすき</text>
+  <text class="jp" x="${PAD}" y="192" font-size="16" fill="${t.fg}">筋トレと寝るのが好き</text>
 
   ${prompt(t, 'ls stack/', 232)}
   ${stackLines}
